@@ -1,0 +1,9 @@
+{
+  "citas": [
+    {
+      "uid": "cita-ficticia",
+      "titulo": "Cita ficticia",
+      "dia": "2030-02-02"
+    }
+  ]
+}
